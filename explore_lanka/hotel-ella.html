@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Hotels in Ella</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="header-container"></div>
+
+  <main class="main-content hotels-page">
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Ella</p>
+        <h1>Hotels in Ella</h1>
+        <p class="section-subtitle">
+          Stay near tea estates, misty hills, and waterfalls with these curated picks.
+        </p>
+        <div class="places-search" data-search-target=".places-cards .place-card" data-search-container=".places-cards">
+          <input type="text" placeholder="Search hotels in Ella..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Places</h2>
+        <div class="places-category-panel">
+          <a href="hotel-ella.html" class="category-chip full-width active-chip">Ella</a>
+          <a href="hotel-kandy.html" class="category-chip full-width">Kandy</a>
+          <a href="hotel-galle.html" class="category-chip full-width">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hotel-detail-section">
+      <div class="hotel-subcategories">
+        <span class="city-subcategory city-subcategory-label">Categories</span>
+        <div class="hotel-subcategory-list">
+          <button class="city-subcategory" data-filter="all">All</button>
+          <button class="city-subcategory" data-filter="luxury-boutique">Luxury &amp; Boutique</button>
+          <button class="city-subcategory" data-filter="retreats">Retreats</button>
+          <button class="city-subcategory" data-filter="midrange">Highly-Rated Mid-range</button>
+          <button class="city-subcategory" data-filter="budget">Budget-Friendly &amp; Local</button>
+          <button class="city-subcategory" data-filter="guesthouses">Guesthouses</button>
+        </div>
+      </div>
+
+      <div class="places-cards">
+        <article class="place-card" data-category="luxury-boutique">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g616035-d23895393-Reviews-Hide_Ella_Hotel_Resort-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/ella/hide-ella-hotel-resort.png.jpg" alt="Hide-Ella Hotel &amp; Resort" class="place-photo" />
+          </a>
+          <h3>Hide-Ella Hotel &amp; Resort</h3>
+          <p>Glass-fronted suites surrounded by tea estates and private plunge pools.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g616035-d23895393-Reviews-Hide_Ella_Hotel_Resort-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="midrange">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g616035-d14968612-Reviews-EKHO_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/ella/ekho-ella.png" alt="EKHO Ella" class="place-photo" />
+          </a>
+          <h3>EKHO Ella</h3>
+          <p>Panoramic vistas, modern rooms and railway-inspired design overlooking the hills.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g616035-d14968612-Reviews-EKHO_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="luxury-boutique">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g616035-d8431243-Reviews-Morning_Dew_Boutique_Hotel-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/ella/morning%20dew.png" alt="Morning Dew Boutique Hotel" class="place-photo" />
+          </a>
+          <h3>Morning Dew Boutique Hotel</h3>
+          <p>Intimate boutique stay with cozy terraces, infinity pool and curated breakfasts.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g616035-d8431243-Reviews-Morning_Dew_Boutique_Hotel-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="retreats">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g616035-d20125671-Reviews-O2_Villas_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/ella/02%20villas.png" alt="O2 Villas Ella" class="place-photo" />
+          </a>
+          <h3>O2 Villas Ella</h3>
+          <p>Private villas with forest views, plunge pools and on-call butler service.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g616035-d20125671-Reviews-O2_Villas_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="guesthouses">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g616035-d1236751-Reviews-Zion_View_Ella_Green_Retreat-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/ella/zion-view-ella-green.jpg" alt="Zion View Ella Green Retreat" class="place-photo" />
+          </a>
+          <h3>Zion View Ella Green Retreat</h3>
+          <p>Family-run guesthouse with yoga decks, airy rooms and a stunning Ella Gap outlook.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g616035-d1236751-Reviews-Zion_View_Ella_Green_Retreat-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="midrange">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g616035-d26787234-Reviews-Winwood_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/ella/windwood-lla.png" alt="Winwood Ella" class="place-photo" />
+          </a>
+          <h3>Winwood Ella</h3>
+          <p>Stylish mid-range retreat with rooftop bar, cowork spaces and sunset decks.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g616035-d26787234-Reviews-Winwood_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="retreats">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g616035-d28027742-Reviews-Majentra_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/ella/majenta-ella.png" alt="Majentra Ella" class="place-photo" />
+          </a>
+          <h3>Majentra Ella</h3>
+          <p>New hillside sanctuary featuring minimalist suites, spa rituals and valley panoramas.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g616035-d28027742-Reviews-Majentra_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="budget">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g616035-d1599719-Reviews-Chill_Ville_Hotel-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/ella/chill%20ville.png" alt="Chill Ville Hotel" class="place-photo" />
+          </a>
+          <h3>Chill Ville Hotel</h3>
+          <p>Budget-friendly cabanas with infinity pool, rustic dining and warm local hosts.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g616035-d1599719-Reviews-Chill_Ville_Hotel-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

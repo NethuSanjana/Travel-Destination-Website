@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Cafés in Kandy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div id="header-container"></div>
+
+  <main class="main-content list-page">
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Kandy</p>
+        <h1>Cafés & Tea Houses in Kandy</h1>
+        <p class="section-subtitle">
+          Colonial tearooms, lakeside brunch spots and dessert hideaways near the Temple of the Tooth.
+        </p>
+        <div class="places-search" data-search-target=".list-cards .food-card" data-search-container=".list-cards">
+          <input type="text" placeholder="Search Kandy cafés..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Places</h2>
+        <div class="places-category-panel">
+          <a class="category-chip full-width" href="cafe-ella.html">Ella</a>
+          <a class="category-chip full-width active-chip" href="cafe-kandy.html">Kandy</a>
+          <a class="category-chip full-width" href="cafe-galle.html">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="city-details cafe-detail-section">
+      <h2>Tea & Treats</h2>
+      <div class="city-subcategories">
+        <span class="city-subcategory city-subcategory-label">Categories</span>
+        <div class="city-subcategory-row">
+          <button class="city-subcategory active-chip" data-filter="all">All</button>
+          <button class="city-subcategory" data-filter="beverages">Beverages</button>
+          <button class="city-subcategory" data-filter="specials">Specials</button>
+          <button class="city-subcategory" data-filter="desserts">Desserts</button>
+        </div>
+      </div>
+      <div class="list-cards">
+        <article class="food-card" data-category="desserts">
+          <img src="Resources/cafes/kandy/cafe-banana-chill.png" alt="Cafe Banana Chill" class="place-photo" />
+          <div class="food-info">
+            <h3>Cafe Banana Chill</h3>
+            <p>Bali-inspired smoothie bowls, vegan pancakes and rooftop hammocks.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g304138-d12994881-Reviews-Cafe_Banana_Chill-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="desserts">
+          <img src="Resources/cafes/kandy/buono.png" alt="Buono" class="place-photo" />
+          <div class="food-info">
+            <h3>Buono</h3>
+            <p>Artisanal espresso bar with Italian gelato, rooftop breakfasts and lake views.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g304138-d11694327-Reviews-Buono-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="specials">
+          <img src="Resources/cafes/kandy/cafe-secret-alley.png" alt="Cafe Secret Alley" class="place-photo" />
+          <div class="food-info">
+            <h3>Cafe Secret Alley</h3>
+            <p>Hidden laneway café for brunch boards, burgers, pancakes and detox bowls.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g304138-d12309192-Reviews-Cafe_Secret_Alley-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="beverages">
+          <img src="Resources/cafes/kandy/natural-coffee.jpg" alt="Natural Coffee" class="place-photo" />
+          <div class="food-info">
+            <h3>Natural Coffee</h3>
+            <p>Temple-front coffee house brewing pour-overs, Ceylon tea and fresh pastries.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g304138-d4881287-Reviews-Natural_Coffee-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="specials">
+          <img src="Resources/cafes/kandy/cafe-nuwara.png" alt="Cafe Nuwara" class="place-photo" />
+          <div class="food-info">
+            <h3>Cafe Nuwara</h3>
+            <p>Stylish upstairs lounge with tapas, gourmet sandwiches and signature mocktails.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g304138-d26326255-Reviews-Cafe_Nuwara-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

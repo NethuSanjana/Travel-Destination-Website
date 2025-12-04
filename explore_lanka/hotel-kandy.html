@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Hotels in Kandy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="header-container"></div>
+
+  <main class="main-content hotels-page">
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Kandy</p>
+        <h1>Hotels in Kandy</h1>
+        <p class="section-subtitle">
+          Heritage stays, lakefront elegance, and hillside resorts tailored for Kandy.
+        </p>
+        <div class="places-search" data-search-target=".places-cards .place-card" data-search-container=".places-cards">
+          <input type="text" placeholder="Search hotels in Kandy..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Places</h2>
+        <div class="places-category-panel">
+          <a href="hotel-ella.html" class="category-chip full-width">Ella</a>
+          <a href="hotel-kandy.html" class="category-chip full-width active-chip">Kandy</a>
+          <a href="hotel-galle.html" class="category-chip full-width">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hotel-detail-section">
+      <div class="hotel-subcategories">
+        <span class="city-subcategory city-subcategory-label">Categories</span>
+        <div class="hotel-subcategory-list">
+          <button class="city-subcategory" data-filter="all">All</button>
+          <button class="city-subcategory" data-filter="heritage-boutique">Heritage &amp; Boutique Charm</button>
+          <button class="city-subcategory" data-filter="luxury-riverside">Luxury &amp; Riverside Elegance</button>
+          <button class="city-subcategory" data-filter="midrange-budget">Mid-Range &amp; Budget-Friendly</button>
+        </div>
+      </div>
+
+      <div class="places-cards">
+        <article class="place-card" data-category="midrange-budget">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g304138-d25367549-Reviews-Grand_Serendib_Hotel-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/kandy/grand-serendib-hotel.png.jpg" alt="Grand Serendib Hotel" class="place-photo" />
+          </a>
+          <h3>Grand Serendib Hotel</h3>
+          <p>Modern stay minutes from the lake with rooftop dining and skyline views.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g304138-d25367549-Reviews-Grand_Serendib_Hotel-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="heritage-boutique">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g304138-d15149838-Reviews-The_Radh-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/kandy/the-radh.jpg" alt="The Radh Kandy" class="place-photo" />
+          </a>
+          <h3>The Radh</h3>
+          <p>Boutique heritage gem near the Temple of the Tooth with plunge pools &amp; butler service.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g304138-d15149838-Reviews-The_Radh-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="luxury-riverside">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g12220047-d480276-Reviews-Amaya_Hills_Kandy-Heerassagala_Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/kandy/amaya-hills.jpg" alt="Amaya Hills Kandy" class="place-photo" />
+          </a>
+          <h3>Amaya Hills Kandy</h3>
+          <p>Resort-in-the-clouds pairing regal interiors with a spectacular hilltop infinity pool.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g12220047-d480276-Reviews-Amaya_Hills_Kandy-Heerassagala_Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="luxury-riverside">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g304138-d7729062-Reviews-Radisson_Hotel_Kandy-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/kandy/radisson.png" alt="Radisson Hotel Kandy" class="place-photo" />
+          </a>
+          <h3>Radisson Hotel Kandy</h3>
+          <p>Contemporary escape with rooftop pool, sunset bar and city panoramas.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g304138-d7729062-Reviews-Radisson_Hotel_Kandy-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="heritage-boutique">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g304138-d27146644-Reviews-The_Trees_Kandy-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/kandy/trees kenady.png" alt="The Trees Kandy" class="place-photo" />
+          </a>
+          <h3>The Trees Kandy</h3>
+          <p>Design-forward jungle retreat offering just a handful of villas amid cinnamon groves.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g304138-d27146644-Reviews-The_Trees_Kandy-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="luxury-riverside">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g304138-d5566703-Reviews-Earl_s_Regent_Hotel-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/kandy/earl-s-regent-hotel.jpg" alt="Earl's Regent Hotel" class="place-photo" />
+          </a>
+          <h3>Earl's Regent Hotel</h3>
+          <p>Grand columns, Ayurvedic spa and lagoon-style pool overlooking the mountains.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g304138-d5566703-Reviews-Earl_s_Regent_Hotel-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="midrange-budget">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g304138-d25308618-Reviews-Rivora_Heights-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/kandy/rivora.png" alt="Rivora Heights" class="place-photo" />
+          </a>
+          <h3>Rivora Heights</h3>
+          <p>Stylish hillside hideaway with sunset terraces, plunge pool and curated day trips.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g304138-d25308618-Reviews-Rivora_Heights-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="luxury-riverside">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g304138-d316941-Reviews-Mahaweli_Reach_Hotel-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/kandy/mahaweli-reach.png" alt="Mahaweli Reach Hotel" class="place-photo" />
+          </a>
+          <h3>Mahaweli Reach Hotel</h3>
+          <p>Iconic riverside legend with colonial suites, river cruises and candlelit dining.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g304138-d316941-Reviews-Mahaweli_Reach_Hotel-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

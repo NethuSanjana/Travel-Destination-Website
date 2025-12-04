@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Cafes & Restaurants</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared header -->
+  <div id="header-container"></div>
+
+  <main class="main-content hotels-page">
+    <!-- Hero -->
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Food & Culture</p>
+        <h1>Cafés & Restaurants</h1>
+        <p class="section-subtitle">
+          Search for your next coffee break or brunch spot across Sri Lanka’s favourite cities.
+        </p>
+        <div class="places-search" data-search-target=".places-cards .place-card" data-search-container=".places-cards">
+          <input type="text" placeholder="Search for your next café..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Places</h2>
+        <div class="places-category-panel">
+          <a href="cafe-ella.html" class="category-chip full-width">Ella</a>
+          <a href="cafe-kandy.html" class="category-chip full-width">Kandy</a>
+          <a href="cafe-galle.html" class="category-chip full-width">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured cafés -->
+    <section class="places-results">
+      <header style="margin-bottom: 1rem;">
+        <h2>Featured cafés</h2>
+        <p class="section-subtitle">A quick sip of Ella, Kandy and Galle. Tap a card to open the TripAdvisor reviews.</p>
+      </header>
+      <div class="places-cards" id="featured-cafes">
+        <article class="place-card">
+          <a href="https://www.tripadvisor.com/Restaurant_Review-g616035-d32893763-Reviews-Crefals_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/cafes/ella/crefals.png" alt="Crefals Ella" class="place-photo" />
+          </a>
+          <h3>Crefals Ella</h3>
+          <p>Ella · Sunset cocktails, fusion tapas and treehouse ambience.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g616035-d32893763-Reviews-Crefals_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card">
+          <a href="https://www.tripadvisor.com/Restaurant_Review-g304138-d14762812-Reviews-The_Barn_By_Starbeans-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/cafes/kandy/cafe-banana-chill.png" alt="The Barn by Starbeans" class="place-photo" />
+          </a>
+          <h3>Cafe Banana Chill</h3>
+          <p>Welcome to Banana Chill ! Kandy's coolest cafe that is sure to tantalize your taste buds!</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g304138-d12994881-Reviews-Cafe_Banana_Chill-Kandy_Kandy_District_Central_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card">
+          <a href="https://www.tripadvisor.com/Restaurant_Review-g644047-d11850226-Reviews-Rainbow_Cafe-Unawatuna_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/cafes/galle/celestrial-tea-co.png" alt="Rainbow Café" class="place-photo" />
+          </a>
+          <h3>Celestial Tea Co</h3>
+          <p>Galle · Plant-based treats, colourful bowls and fort rooftop views.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g297896-d33322174-Reviews-Celestial_Tea_Co-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+

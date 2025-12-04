@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Place to Visit: Galle</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared header -->
+  <div id="header-container"></div>
+
+  <main class="main-content places-page">
+    <!-- Galle hero -->
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Destination</p>
+        <h1>Place to Visit – Galle</h1>
+        <p class="section-subtitle">
+          Wander through Galle’s coastal charm, historic fort streets, and island escapes.
+        </p>
+        <div class="places-search" data-search-target=".places-cards .place-card" data-search-container=".places-cards">
+          <input type="text" placeholder="Search place..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Categories</h2>
+        <div class="places-category-panel">
+          <a href="place-ella.html" class="category-chip full-width">Ella</a>
+          <a href="place-kandy.html" class="category-chip full-width">Kandy</a>
+          <a href="place-galle.html" class="category-chip full-width">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galle spots -->
+    <section class="place-detail-section">
+      <div class="city-subcategories">
+        <span class="city-subcategory city-subcategory-label">Categories</span>
+        <div class="city-subcategory-row">
+          <button class="city-subcategory" data-filter="all">All</button>
+          <button class="city-subcategory" data-filter="nature-scenic">Nature &amp; Scenic</button>
+          <button class="city-subcategory" data-filter="heritage">Heritage</button>
+          <button class="city-subcategory" data-filter="relaxation">Relaxation</button>
+        </div>
+      </div>
+
+      <div class="places-cards">
+        <article class="place-card" data-category="heritage">
+          <a href="https://maps.app.goo.gl/jB6KNxTDPdd3yfZ26" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/galle/gallefort.png" alt="Galle Fort" class="place-photo" />
+          </a>
+          <h3>Galle Fort</h3>
+        </article>
+        <article class="place-card" data-category="nature-scenic">
+          <a href="https://maps.app.goo.gl/LgMWfUZo3uCapN7s6" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/galle/unawatuna.png" alt="Unawatuna Beach" class="place-photo" />
+          </a>
+          <h3>Unawatuna Beach</h3>
+        </article>
+        <article class="place-card" data-category="nature-scenic">
+          <a href="https://maps.app.goo.gl/gGQTguTa8YFkt6e99" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/galle/talpebeach.png" alt="Talpe Beach" class="place-photo" />
+          </a>
+          <h3>Talpe Beach</h3>
+        </article>
+        <article class="place-card" data-category="heritage">
+          <a href="https://maps.app.goo.gl/XGXg8UYNKLDFnitV9" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/galle/stilt.png" alt="Stilt Fishermen" class="place-photo" />
+          </a>
+          <h3>Stilt Fishermen</h3>
+        </article>
+        <article class="place-card" data-category="nature-scenic">
+          <a href="https://maps.app.goo.gl/RLWVPVY2qEyF3BKaA" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/galle/junglebeach.png" alt="Jungle Beach" class="place-photo" />
+          </a>
+          <h3>Jungle Beach</h3>
+        </article>
+        <article class="place-card" data-category="heritage">
+          <a href="https://maps.app.goo.gl/VtDkuvoW29MoftiF6" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/galle/underwater-museum.png" alt="Underwater Museum - Galle" class="place-photo" />
+          </a>
+          <h3>Underwater Museum - Galle</h3>
+        </article>
+        <article class="place-card" data-category="relaxation">
+          <a href="https://maps.app.goo.gl/j5Upaj5D1ZcKDXLQ8" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/galle/lagoon-canoeing.png" alt="Lagoon Canoeing Tour" class="place-photo" />
+          </a>
+          <h3>Lagoon Canoeing Tour</h3>
+        </article>
+        <article class="place-card" data-category="heritage">
+          <a href="https://maps.app.goo.gl/fjwDuMpMqKHb6w5Z8" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/galle/gallelighthouse.png" alt="Galle Lighthouse" class="place-photo" />
+          </a>
+          <h3>Galle Lighthouse</h3>
+        </article>
+        <article class="place-card" data-category="nature-scenic">
+          <a href="https://maps.app.goo.gl/i2Si8wTwLjUdfExD9" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/galle/rumassala.png" alt="Rumassala" class="place-photo" />
+          </a>
+          <h3>Rumassala</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- Map Placeholder -->
+    <section class="places-map">
+      <h2>Explore Galle on Map</h2>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126961.69624267837!2d80.1295951007494!3d6.055885333607595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae173bb6932fce3%3A0x4a35b903f9c64c03!2sGalle!5e0!3m2!1sen!2slk!4v1763535038576!5m2!1sen!2slk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+

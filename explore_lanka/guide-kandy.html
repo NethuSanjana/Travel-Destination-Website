@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ExploreLanka – Kandy Tour Guides</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="header-container"></div>
+
+  <main class="main-content">
+    <section class="guides-hero">
+      <div class="guides-hero-left">
+        <p class="eyebrow">Kandy</p>
+        <h1>Filter Tour Guides – Kandy</h1>
+        <p class="section-subtitle">
+          Explore royal heritage, scenic lakes, and lush hill country with local experts.
+        </p>
+        <div class="list-search" data-search-target=".guides-results .guide-card" data-search-container=".guides-results">
+          <input type="text" placeholder="Search Kandy guides..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="guides-hero-right">
+        <h2>Places</h2>
+        <div class="guides-category-panel">
+          <a href="guide-ella.html" class="category-chip full-width">Ella</a>
+          <a href="guide-kandy.html" class="category-chip full-width active-chip">Kandy</a>
+          <a href="guide-galle.html" class="category-chip full-width">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="tour-guide">
+      <h2>Kandy Tour Guides</h2>
+      <div class="guides-layout">
+        <div class="guides-filters">
+          <h3 class="guide-city-label">Kandy</h3>
+          <div class="guides-filter-block">
+            <h3>Driver Guide</h3>
+            <div class="filter-group vertical">
+              <label><input type="checkbox" /> Yes</label>
+              <label><input type="checkbox" /> No</label>
+            </div>
+          </div>
+          <div class="guides-filter-block">
+            <h3>Tour Guide Language</h3>
+            <div class="lang-options vertical">
+              <label><input type="radio" name="lang" checked /> English</label>
+              <label><input type="radio" name="lang" /> German</label>
+              <label><input type="radio" name="lang" /> French</label>
+              <label><input type="radio" name="lang" /> Japanese</label>
+            </div>
+          </div>
+          <button class="btn-primary guides-apply-btn">Apply Filters</button>
+        </div>
+
+        <div class="guides-results">
+          <div class="guide-card">
+            <div class="guide-photo"></div>
+            <div class="guide-info">
+              <h4>Ruwan Jayasuriya</h4>
+              <button class="btn-view-guide">view guide</button>
+              <p>Driver Guide: <span>Yes</span></p>
+              <p>Language: <span>English</span></p>
+            </div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-photo"></div>
+            <div class="guide-info">
+              <h4>Sanduni Perera</h4>
+              <button class="btn-view-guide">view guide</button>
+              <p>Driver Guide: <span>No</span></p>
+              <p>Language: <span>German</span></p>
+            </div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-photo"></div>
+            <div class="guide-info">
+              <h4>Mahesh Ranasinghe</h4>
+              <button class="btn-view-guide">view guide</button>
+              <p>Driver Guide: <span>Yes</span></p>
+              <p>Language: <span>French</span></p>
+            </div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-photo"></div>
+            <div class="guide-info">
+              <h4>Harini Wijesekera</h4>
+              <button class="btn-view-guide">view guide</button>
+              <p>Driver Guide: <span>No</span></p>
+              <p>Language: <span>English</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

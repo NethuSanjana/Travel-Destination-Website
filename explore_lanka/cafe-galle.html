@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Cafés in Galle</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="header-container"></div>
+
+  <main class="main-content list-page">
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Galle</p>
+        <h1>Fort Cafés & Coastal Bites</h1>
+        <p class="section-subtitle">
+          Sip iced lattes inside Dutch-era townhouses or grab fresh seafood tostadas by the beach.
+        </p>
+        <div class="places-search" data-search-target=".list-cards .food-card" data-search-container=".list-cards">
+          <input type="text" placeholder="Search Galle cafés..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Places</h2>
+        <div class="places-category-panel">
+          <a class="category-chip full-width" href="cafe-ella.html">Ella</a>
+          <a class="category-chip full-width" href="cafe-kandy.html">Kandy</a>
+          <a class="category-chip full-width active-chip" href="cafe-galle.html">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="city-details cafe-detail-section">
+      <h2>Fort Favourites</h2>
+      <div class="city-subcategories">
+        <span class="city-subcategory city-subcategory-label">Categories</span>
+        <div class="city-subcategory-row">
+          <button class="city-subcategory active-chip" data-filter="all">All</button>
+          <button class="city-subcategory" data-filter="beverages">Beverages</button>
+          <button class="city-subcategory" data-filter="specials">Specials</button>
+          <button class="city-subcategory" data-filter="desserts">Desserts</button>
+        </div>
+      </div>
+      <div class="list-cards">
+        <article class="food-card" data-category="beverages">
+          <img src="Resources/cafes/galle/celestrial-tea-co.png" alt="Celestial Tea Co" class="place-photo" />
+          <div class="food-info">
+            <h3>Celestial Tea Co.</h3>
+            <p>Tea flights, spice cakes and sunset views of the ramparts.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g297896-d33322174-Reviews-Celestial_Tea_Co-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="specials">
+          <img src="Resources/cafes/galle/cafe-82.jpg" alt="Cafe 82" class="place-photo" />
+          <div class="food-info">
+            <h3>Cafe 82</h3>
+            <p>Rustic fort café with all-day brunch, iced coffees and fresh pastries.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g297896-d13406285-Reviews-Cafe_82-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="specials">
+          <img src="Resources/cafes/galle/luaama-beach.png" alt="Luuma Beach" class="place-photo" />
+          <div class="food-info">
+            <h3>Luuma Beach</h3>
+            <p>Seaside sanctuary for tacos, mezze, mixology and sunset DJ sessions.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g297896-d25096264-Reviews-Luuma_Beach-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="specials">
+          <img src="Resources/cafes/galle/punato-cafe.png" alt="Punto Cafe" class="place-photo" />
+          <div class="food-info">
+            <h3>Punto Cafe</h3>
+            <p>Cosy fort favourite serving Sri Lankan tapas, hoppers and creative lattes.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g297896-d2064892-Reviews-Punto_Cafe-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="desserts">
+          <img src="Resources/cafes/galle/barista-cafe-aroma-unawatuna.jpg" alt="Barista Cafe Aroma Unawatuna" class="place-photo" />
+          <div class="food-info">
+            <h3>Barista Cafe Aroma Unawatuna</h3>
+            <p>Lavazza coffee hub for iced blends, cakes and grab-and-go brunch plates.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g297896-d14791053-Reviews-Barista_Cafe_Aroma_Unawatuna-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="beverages">
+          <img src="Resources/cafes/galle/coffee-bunch.png" alt="Coffee Brunch Galle Fort" class="place-photo" />
+          <div class="food-info">
+            <h3>Coffee Brunch Galle Fort</h3>
+            <p>All-day breakfast bar brewing Sri Lankan coffee with artisan toasts and bowls.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g297896-d26827972-Reviews-Coffee_Brunch_Galle_Fort-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

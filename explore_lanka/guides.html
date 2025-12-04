@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ExploreLanka – Filter Tour Guides</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Shared header + hero -->
+  <div id="header-container"></div>
+
+  <main class="main-content">
+    <!-- Hero with category selector -->
+    <section class="guides-hero">
+      <div class="guides-hero-left">
+        <p class="eyebrow">Plan Your Tour</p>
+        <h1>Filter Tour Guides</h1>
+        <p class="section-subtitle">
+          Choose driver availability, languages, and browse curated guides ready to show you Sri Lanka.
+        </p>
+        <div class="list-search" data-search-target=".guides-results .guide-card" data-search-container=".guides-results">
+          <input type="text" placeholder="Search guide or city..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="guides-hero-right">
+        <h2>Places</h2>
+        <div class="guides-category-panel">
+          <a href="guide-ella.html" class="category-chip full-width">Ella</a>
+          <a href="guide-kandy.html" class="category-chip full-width">Kandy</a>
+          <a href="guide-galle.html" class="category-chip full-width">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Tour Guide page layout -->
+    <section class="tour-guide">
+      <h2>All Tour Guides</h2>
+      <p class="section-subtitle">
+        Use the filters below or jump into a city-specific page using the category panel above.
+      </p>
+
+      <div class="guides-layout">
+        <!-- Left: filters -->
+        <div class="guides-filters">
+          <div class="guides-search">
+            <label for="guide-search" class="guides-search-label">Search your place...</label>
+            <div class="guides-search-row" data-search-target=".guides-results .guide-card" data-search-container=".guides-results">
+              <input id="guide-search" type="text" placeholder="Search for your place..." />
+              <button class="btn-primary guides-search-btn">Search guides</button>
+            </div>
+          </div>
+
+          <div class="guides-filter-block">
+            <h3>Driver Guide</h3>
+            <div class="filter-group vertical">
+              <label><input type="checkbox" id="driver-guide" /> Yes</label>
+              <label><input type="checkbox" id="with-guide" /> No</label>
+            </div>
+          </div>
+
+          <div class="guides-filter-block">
+            <h3>Tour Guide Language</h3>
+            <div class="lang-options vertical">
+              <label><input type="radio" name="lang" value="en" checked /> English</label>
+              <label><input type="radio" name="lang" value="de" /> German</label>
+              <label><input type="radio" name="lang" value="fr" /> French</label>
+              <label><input type="radio" name="lang" value="ja" /> Japanese</label>
+            </div>
+          </div>
+
+          <button class="btn-primary guides-apply-btn">Apply Filters</button>
+        </div>
+
+        <!-- Right: guide cards with dummy driver details -->
+        <div class="guides-results">
+          <div class="guide-card" data-guide-id="kasun">
+            <div class="guide-photo">
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80" alt="Kasun Perera" loading="lazy" />
+            </div>
+            <div class="guide-info">
+              <h4>Kasun Perera – Ella</h4>
+              <button class="btn-view-guide" type="button">View guide</button>
+              <p>Driver Guide: <span>Yes (Hybrid car)</span></p>
+              <p>Languages: <span>English, Sinhala</span></p>
+              <p>Experience: <span>6 years</span></p>
+            </div>
+          </div>
+
+          <div class="guide-card" data-guide-id="nimasha">
+            <div class="guide-photo">
+              <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=600&q=80" alt="Nimasha Fernando" loading="lazy" />
+            </div>
+            <div class="guide-info">
+              <h4>Nimasha Fernando – Kandy</h4>
+              <button class="btn-view-guide" type="button">View guide</button>
+              <p>Driver Guide: <span>No (guide only)</span></p>
+              <p>Languages: <span>English, French</span></p>
+              <p>Experience: <span>4 years</span></p>
+            </div>
+          </div>
+
+          <div class="guide-card" data-guide-id="ruwan">
+            <div class="guide-photo">
+              <img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=600&q=80" alt="Ruwan Jayasinghe" loading="lazy" />
+            </div>
+            <div class="guide-info">
+              <h4>Ruwan Jayasinghe – Galle</h4>
+              <button class="btn-view-guide" type="button">View guide</button>
+              <p>Driver Guide: <span>Yes (7-seater van)</span></p>
+              <p>Languages: <span>English, German</span></p>
+              <p>Experience: <span>10 years</span></p>
+            </div>
+          </div>
+
+          <div class="guide-card" data-guide-id="tharindi">
+            <div class="guide-photo">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Tharindi Silva" loading="lazy" />
+            </div>
+            <div class="guide-info">
+              <h4>Tharindi Silva – Kandy & Ella</h4>
+              <button class="btn-view-guide" type="button">View guide</button>
+              <p>Driver Guide: <span>No (works with partner driver)</span></p>
+              <p>Languages: <span>English, Japanese</span></p>
+              <p>Experience: <span>5 years</span></p>
+            </div>
+          </div>
+
+          <div class="guide-card" data-guide-id="chaminda">
+            <div class="guide-photo">
+              <img src="https://images.unsplash.com/photo-1522556189639-b150ed9c4330?auto=format&fit=crop&w=600&q=80" alt="Chaminda Rathnayake" loading="lazy" />
+            </div>
+            <div class="guide-info">
+              <h4>Chaminda Rathnayake – Islandwide</h4>
+              <button class="btn-view-guide" type="button">View guide</button>
+              <p>Driver Guide: <span>Yes (SUV)</span></p>
+              <p>Languages: <span>English</span></p>
+              <p>Experience: <span>12 years</span></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Guide modal -->
+        <div id="guide-modal-overlay" class="guide-modal-overlay" aria-hidden="true">
+          <div class="guide-modal" role="dialog" aria-modal="true" aria-labelledby="modal-guide-name">
+            <button class="modal-close-btn" type="button" aria-label="Close guide details">&times;</button>
+            <div class="modal-header">
+              <div>
+                <p class="modal-city-label" id="modal-guide-city"></p>
+                <h3 id="modal-guide-name">Guide name</h3>
+                <p class="modal-driver-type" id="modal-guide-driver"></p>
+              </div>
+              <div class="modal-badge" id="modal-guide-experience">Experience</div>
+            </div>
+            <p class="modal-description" id="modal-guide-description">
+              Description placeholder for the selected guide.
+            </p>
+            <div class="modal-reviews">
+              <h4>Traveler Highlights</h4>
+              <div id="modal-guide-reviews"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+

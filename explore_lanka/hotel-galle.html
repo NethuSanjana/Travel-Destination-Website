@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Hotels in Galle</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="header-container"></div>
+
+  <main class="main-content hotels-page">
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Galle</p>
+        <h1>Hotels in Galle</h1>
+        <p class="section-subtitle">
+          Beach resorts, heritage charm, and boutique stays along the southern coast.
+        </p>
+        <div class="places-search" data-search-target=".places-cards .place-card" data-search-container=".places-cards">
+          <input type="text" placeholder="Search hotels in Galle..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Places</h2>
+        <div class="places-category-panel">
+          <a href="hotel-ella.html" class="category-chip full-width">Ella</a>
+          <a href="hotel-kandy.html" class="category-chip full-width">Kandy</a>
+          <a href="hotel-galle.html" class="category-chip full-width active-chip">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hotel-detail-section">
+      <div class="hotel-subcategories">
+        <span class="city-subcategory city-subcategory-label">Categories</span>
+        <div class="hotel-subcategory-list">
+          <button class="city-subcategory" data-filter="all">All</button>
+          <button class="city-subcategory" data-filter="heritage-boutique">Heritage &amp; Boutique Charm</button>
+          <button class="city-subcategory" data-filter="luxury-resort">Luxury &amp; Resort Hotels</button>
+          <button class="city-subcategory" data-filter="budget-local">Budget-Friendly &amp; Local</button>
+        </div>
+      </div>
+
+      <div class="places-cards">
+        <article class="place-card" data-category="luxury-resort">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g608521-d10039170-Reviews-Hotel_Riu_Sri_Lanka-Ahungalla_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/galle/hotel-riu-sri-lanka.jpg" alt="Hotel Riu Sri Lanka" class="place-photo" />
+          </a>
+          <h3>Hotel Riu Sri Lanka</h3>
+          <p>All-inclusive mega resort with multiple pools, themed dining and a pristine Ahungalla beach strip.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g608521-d10039170-Reviews-Hotel_Riu_Sri_Lanka-Ahungalla_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="luxury-resort">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g297895-d15292088-Reviews-Cinnamon_Bentota_Beach_Signature_Selection-Bentota_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/galle/cinnamon-bentota-beach.jpg" alt="Cinnamon Bentota Beach" class="place-photo" />
+          </a>
+          <h3>Cinnamon Bentota Beach</h3>
+          <p>Revived Geoffrey Bawa icon with tropical courtyards, curated dining and lagoon adventures.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g297895-d15292088-Reviews-Cinnamon_Bentota_Beach_Signature_Selection-Bentota_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="luxury-resort">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g297895-d306383-Reviews-Taj_Bentota_Resort_Spa-Bentota_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/galle/taj-bentota.png" alt="Taj Bentota Resort &amp; Spa" class="place-photo" />
+          </a>
+          <h3>Taj Bentota Resort &amp; Spa</h3>
+          <p>Iconic clifftop retreat combining Indian Ocean views, Ayurvedic spa rituals and famed Taj service.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g297895-d306383-Reviews-Taj_Bentota_Resort_Spa-Bentota_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="luxury-resort">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g297896-d10954536-Reviews-Radisson_Blu_Resort_Galle-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/galle/radission.png" alt="Radisson Blu Resort Galle" class="place-photo" />
+          </a>
+          <h3>Radisson Blu Resort Galle</h3>
+          <p>Beachfront glass façades, rooftop lounge and a palm-lined infinity pool minutes from Galle Fort.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g297896-d10954536-Reviews-Radisson_Blu_Resort_Galle-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="heritage-boutique">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g297896-d14033359-Reviews-Le_Grand_Galle-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/galle/le-grand-galle.png" alt="Le Grand Galle" class="place-photo" />
+          </a>
+          <h3>Le Grand Galle</h3>
+          <p>Luxury suites perched by the lighthouse with plunge pools and unobstructed fort vistas.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g297896-d14033359-Reviews-Le_Grand_Galle-Galle_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="luxury-resort">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g608521-d496623-Reviews-Heritance_Ahungalla-Ahungalla_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/galle/heritance-ahungalla.jpg" alt="Heritance Ahungalla" class="place-photo" />
+          </a>
+          <h3>Heritance Ahungalla</h3>
+          <p>A Geoffrey Bawa masterpiece with twin infinity pools, sunset lounges and award-winning cuisine.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g608521-d496623-Reviews-Heritance_Ahungalla-Ahungalla_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="heritage-boutique">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g297895-d306376-Reviews-Jetwing_Saman_Villas_A_Luxury_Reserve-Bentota_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/galle/jetwing-saman.png" alt="Jetwing Saman Villas" class="place-photo" />
+          </a>
+          <h3>Jetwing Saman Villas</h3>
+          <p>Iconic boutique escape with cliff-edge suites, private plunge pools and butler service.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g297895-d306376-Reviews-Jetwing_Saman_Villas_A_Luxury_Reserve-Bentota_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+        <article class="place-card" data-category="budget-local">
+          <a href="https://www.tripadvisor.com/Hotel_Review-g644047-d13223642-Reviews-Thaproban_Pavilion_Waves-Unawatuna_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/hotels/galle/thaproban-pavilion-waves.jpg" alt="Thaproban Pavilion Waves" class="place-photo" />
+          </a>
+          <h3>Thaproban Pavilion Waves</h3>
+          <p>Chic all-suite hideaway on Unawatuna bay with swim-up pool bar and easy reef access.</p>
+          <a class="btn-view-guide" href="https://www.tripadvisor.com/Hotel_Review-g644047-d13223642-Reviews-Thaproban_Pavilion_Waves-Unawatuna_Galle_District_Southern_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

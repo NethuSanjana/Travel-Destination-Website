@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Hotels</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="header-container"></div>
+
+  <main class="main-content hotels-page">
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Rest & Relax</p>
+        <h1>Hotels</h1>
+        <p class="section-subtitle">
+          Search for your rest place and browse curated stays across Sri Lanka.
+        </p>
+        <div class="places-search" data-search-target="#featured-hotels .place-card" data-search-container="#featured-hotels">
+          <input type="text" placeholder="Search for your rest place..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Places</h2>
+        <div class="places-category-panel">
+          <a href="hotel-ella.html" class="category-chip full-width">Ella</a>
+          <a href="hotel-kandy.html" class="category-chip full-width">Kandy</a>
+          <a href="hotel-galle.html" class="category-chip full-width">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="places-results">
+      <header style="margin-bottom: 1rem;">
+        <h2>Featured stays</h2>
+        <p class="section-subtitle">A quick taste of Ella, Kandy and Galle hotels. Refresh for new picks.</p>
+      </header>
+      <div class="places-cards" id="featured-hotels"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

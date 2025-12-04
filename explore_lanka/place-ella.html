@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Place to Visit: Ella</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Shared header -->
+  <div id="header-container"></div>
+
+  <main class="main-content places-page">
+    <!-- Ella hero -->
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Destination</p>
+        <h1>Place to Visit – Ella</h1>
+        <p class="section-subtitle">
+          Discover the best spots in Ella, from iconic bridges to serene tea factories and lush nature walks.
+        </p>
+        <div class="places-search" data-search-target=".places-cards .place-card" data-search-container=".places-cards">
+          <input type="text" placeholder="Search place..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Categories</h2>
+        <div class="places-category-panel">
+          <a href="place-ella.html" class="category-chip full-width">Ella</a>
+          <a href="place-kandy.html" class="category-chip full-width">Kandy</a>
+          <a href="place-galle.html" class="category-chip full-width">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ella spots -->
+    <section class="place-detail-section">
+      <div class="city-subcategories">
+        <span class="city-subcategory city-subcategory-label">Categories</span>
+        <div class="city-subcategory-row">
+          <button class="city-subcategory" data-filter="all">All</button>
+          <button class="city-subcategory" data-filter="nature-scenic">Nature &amp; Scenic</button>
+          <button class="city-subcategory" data-filter="heritage">Heritage</button>
+          <button class="city-subcategory" data-filter="tea-tours">Tea Tours</button>
+          <button class="city-subcategory" data-filter="relaxation">Relaxation</button>
+        </div>
+      </div>
+
+      <div class="places-cards">
+        <article class="place-card" data-category="nature-scenic">
+          <a href="https://maps.app.goo.gl/KJhZJH1K8v2QbfY89" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/ella/ravana-falls.webp" alt="Ravana Falls" class="place-photo" />
+          </a>
+          <h3>Ravana Falls</h3>
+        </article>
+        <article class="place-card" data-category="heritage">
+          <a href="https://maps.app.goo.gl/ELUo3aLwrtvHJ8iZA" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/ella/nine-arch-bridge.png" alt="Nine Arch Bridge" class="place-photo" />
+          </a>
+          <h3>Nine Arch Bridge</h3>
+        </article>
+        <article class="place-card" data-category="tea-tours">
+          <a href="https://maps.app.goo.gl/za31tkG4EYfyBUVS8" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/ella/uva-halpewatte-tea-factory.png" alt="Halpewatte Tea Factory" class="place-photo" />
+          </a>
+          <h3>Halpewatte Tea Factory</h3>
+        </article>
+        <article class="place-card" data-category="relaxation">
+          <a href="https://maps.app.goo.gl/yH4tDYM8qw4vYDeo9" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/ella/ella-spice-garden.png" alt="Ella Spice Garden" class="place-photo" />
+          </a>
+          <h3>Ella Spice Garden</h3>
+        </article>
+        <article class="place-card" data-category="heritage">
+          <a href="https://maps.app.goo.gl/2QHeakuGsgFaL9TJ7" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/ella/demodara-loop-tunnel.png" alt="Demodara Loop" class="place-photo" />
+          </a>
+          <h3>Demodara Loop</h3>
+        </article>
+        <article class="place-card" data-category="nature-scenic">
+          <a href="https://maps.app.goo.gl/wHDNXL8wRe2dzauh9" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/ella/ravana-cave.png" alt="Ella Gap" class="place-photo" />
+          </a>
+          <h3>Ella Rock Cave (Ravana's Cave)</h3>
+        </article>
+        <article class="place-card" data-category="nature-scenic">
+          <a href="https://maps.app.goo.gl/zboy1VX2GaJHzP3C7" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/ella/Diyaluma-Falls.png" alt="Diyaluma Falls" class="place-photo" />
+          </a>
+          <h3>Diyaluma Falls</h3>
+        </article>
+        <article class="place-card" data-category="nature-scenic">
+          <a href="https://maps.app.goo.gl/XRkqyW45N7QR1W627" target="_blank" rel="noopener noreferrer">
+            <img src="Resources/places/ella/ella-rock.png" alt="Ella Rock" class="place-photo" />
+          </a>
+          <h3>Little Adam's Peak</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Map -->
+    <section class="places-map">
+      <h2>Explore Ella on Map</h2>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15844.84368750997!2d81.04734705!3d6.865309!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae465955bc09a25%3A0xbdfadcdadec487fb!2sElla!5e0!3m2!1sen!2slk!4v1763531766077!5m2!1sen!2slk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

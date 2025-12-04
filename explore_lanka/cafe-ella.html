@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreLanka – Cafés in Ella</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="header-container"></div>
+
+  <main class="main-content list-page">
+    <section class="places-hero">
+      <div class="places-hero-left">
+        <p class="eyebrow">Ella</p>
+        <h1>Cafés & Restaurants in Ella</h1>
+        <p class="section-subtitle">
+          Fuel up after your hikes with artisan coffee, hearty rice & curry, and iconic rooftop brunch spots.
+        </p>
+        <div class="places-search" data-search-target=".list-cards .food-card" data-search-container=".list-cards">
+          <input type="text" placeholder="Search Ella cafés..." />
+          <button class="btn-primary">Search</button>
+        </div>
+      </div>
+      <div class="places-hero-right">
+        <h2>Places</h2>
+        <div class="places-category-panel">
+          <a class="category-chip full-width active-chip" href="cafe-ella.html">Ella</a>
+          <a class="category-chip full-width" href="cafe-kandy.html">Kandy</a>
+          <a class="category-chip full-width" href="cafe-galle.html">Galle</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="city-details cafe-detail-section">
+      <h2>Local Favourites</h2>
+      <div class="city-subcategories">
+        <span class="city-subcategory city-subcategory-label">Categories</span>
+        <div class="city-subcategory-row">
+          <button class="city-subcategory active-chip" data-filter="all">All</button>
+          <button class="city-subcategory" data-filter="beverages">Beverages</button>
+          <button class="city-subcategory" data-filter="specials">Specials</button>
+          <button class="city-subcategory" data-filter="desserts">Desserts</button>
+        </div>
+      </div>
+      <div class="list-cards">
+        <article class="food-card" data-category="specials">
+          <img src="Resources/cafes/ella/crefals.png" alt="Crefals Ella" class="place-photo" />
+          <div class="food-info">
+            <h3>Crefals Ella</h3>
+            <p>Contemporary treehouse café serving fusion plates, cocktails and live music.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g616035-d32893763-Reviews-Crefals_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="beverages">
+          <img src="Resources/cafes/ella/the-barn-by-starbeans.jpg" alt="The Barn By Starbeans" class="place-photo" />
+          <div class="food-info">
+            <h3>The Barn By Starbeans</h3>
+            <p>Specialty coffee roastery with barn-style seating, waffles and cold brew flights.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g616035-d14762812-Reviews-The_Barn_By_Starbeans-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="specials">
+          <img src="Resources/cafes/ella/mandala-cafe-bar-ella.jpg" alt="Mandala Cafe &amp; Bar" class="place-photo" />
+          <div class="food-info">
+            <h3>Mandala Cafe &amp; Bar</h3>
+            <p>Boho rooftop bar with mezze platters, mocktails and weekend DJ sets.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g616035-d14211563-Reviews-Mandala_Cafe_Bar-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="desserts">
+          <img src="Resources/cafes/ella/rainbow-cafe.png" alt="Rainbow Cafe" class="place-photo" />
+          <div class="food-info">
+            <h3>Rainbow Cafe</h3>
+            <p>Plant-based rainbow bowls, smoothie jars and colourful crepes in a garden nook.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g616035-d11850226-Reviews-Rainbow_Cafe-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="desserts">
+          <img src="Resources/cafes/ella/cafe-bele-ella.png" alt="Cafe Belle Ella" class="place-photo" />
+          <div class="food-info">
+            <h3>Café Belle Ella</h3>
+            <p>French-inspired brunch plates, delicate pastries and artisan espresso.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g616035-d28143643-Reviews-Cafe_Belle_Ella-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="specials">
+          <img src="Resources/cafes/ella/cafe-ufo-ella-sri-lanka.jpg" alt="Cafe UFO" class="place-photo" />
+          <div class="food-info">
+            <h3>Cafe UFO</h3>
+            <p>All-day breakfast, burgers, shisha lounge and board games till late.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g616035-d16640610-Reviews-Cafe_UFO-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="specials">
+          <img src="Resources/cafes/ella/cafe-one-love.jpg" alt="Cafe One Love" class="place-photo" />
+          <div class="food-info">
+            <h3>Cafe One Love</h3>
+            <p>Reggae vibes, vegan curries, hammocks and nightly bonfires overlooking Ella Gap.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g616035-d12081184-Reviews-Cafe_One_Love-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+        <article class="food-card" data-category="beverages">
+          <img src="Resources/cafes/ella/hiking-bar.png" alt="Hiking Bar &amp; Restaurant" class="place-photo" />
+          <div class="food-info">
+            <h3>Hiking Bar &amp; Restaurant</h3>
+            <p>Backpacker hangout famous for kottu, live reggae and post-trek cocktails.</p>
+            <a class="btn-view-guide" href="https://www.tripadvisor.com/Restaurant_Review-g616035-d6892248-Reviews-Hiking_Bar_Restaurant-Ella_Uva_Province.html" target="_blank" rel="noopener noreferrer">View on TripAdvisor</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

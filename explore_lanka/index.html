@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ExploreLanka – Discover Sri Lanka</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header will be loaded here from header.html -->
+  <div id="header-container"></div>
+
+  <!-- Hero Section with GIF Background -->
+  <div class="hero-wrapper">
+    <!-- Tropical GIF Background -->
+    <div class="tropical-gif">
+      <img src="Resources/tropical.gif" alt="Tropical decoration" />
+    </div>
+
+    <!-- Home Hero (only on index) -->
+    <section class="hero-section" id="top">
+    <div class="hero-content">
+      <h1>Welcome to Explore Lanka</h1>
+      <p>Your ultimate guide to explore Sri Lanka's beauty.</p>
+      <div class="hero-search">
+        <input type="text" placeholder="Search for your next adventure..." />
+        <button class="btn-search">Search</button>
+      </div>
+      <div class="city-buttons">
+        <button class="city-btn">Ella</button>
+        <button class="city-btn">Kandy</button>
+        <button class="city-btn">Galle</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="Resources/places/lanka.png" alt="Sri Lanka" />
+    </div>
+  </section>
+  </div>
+
+  <!-- Main Content (unchanged from your original) -->
+  <main class="main-content">
+    <!-- Popular Destinations -->
+    <section class="destinations" id="places">
+      <h2>Popular Destinations</h2>
+      <div class="destination-grid">
+        <div class="destination-card" data-city="ella">
+          <img src="Resources/places/ella.png" alt="Ella" />
+          <h3>Ella</h3>
+          <p>Nature & Scenic Views</p>
+        </div>
+        <div class="destination-card" data-city="kandy">
+          <img src="Resources/places/kandy.png" alt="Kandy" />
+          <h3>Kandy</h3>
+          <p>Cultural & Historical Places</p>
+        </div>
+        <div class="destination-card" data-city="galle">
+          <img src="Resources/places/galle.png" alt="Galle" />
+          <h3>Galle</h3>
+          <p>Tea & Plantation Views</p>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="places.html" class="btn-outline">See all places to visit</a>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+      <h2>Explore by Category</h2>
+      <div class="category-grid">
+        <div class="category-item">
+          <div class="icon">🌿</div>
+          <h3>Nature & Scenic Views</h3>
+          <p>Discover breathtaking landscapes and serene views.</p>
+        </div>
+        <div class="category-item">
+          <div class="icon">🏯</div>
+          <h3>Cultural & Historical Places</h3>
+          <p>Immerse yourself in Sri Lanka’s rich heritage.</p>
+        </div>
+        <div class="category-item">
+          <div class="icon">🍃</div>
+          <h3>Tea & Plantation Tours</h3>
+          <p>Sip tea amidst rolling hills and lush plantations.</p>
+        </div>
+        <div class="category-item">
+          <div class="icon">🚶</div>
+          <h3>Relaxation & Nature Walks</h3>
+          <p>Unwind and reconnect with nature on peaceful trails.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cafes & Restaurants -->
+    <section class="cafes" id="cafes">
+      <h2>Cafés & Restaurants</h2>
+      <div class="cafe-grid">
+        <div class="cafe-card">
+          <img src="Resources/cafes/ella/crefals.png" alt="Cafe Chill" />
+          <h3>Crefals Ella</h3>
+          <p>Ella</p>
+        </div>
+        <div class="cafe-card">
+          <img src="Resources/cafes/kandy/buono.png" alt="Department of Coffee" />
+          <h3>Buono</h3>
+          <p>Kandy</p>
+        </div>
+        <div class="cafe-card">
+          <img src="Resources/cafes/galle/celestrial-tea-co.png" alt="Celestial Tea Co." />
+          <h3>Celestial Tea Co.</h3>
+          <p>Galle</p>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a class="btn-outline" href="cafes.html">See all cafés & restaurants</a>
+      </div>
+    </section>
+
+    <!-- Tour Guide CTA linking to separate page -->
+    <section class="tour-guide" id="guides">
+      <h2>Need a Tour Guide?</h2>
+      <p class="section-subtitle">
+        Choose language, driver options and more in our dedicated tour guide filter page.
+      </p>
+      <div class="guide-filter" style="text-align:center; max-width:480px;">
+        <a href="guides.html" class="btn-primary" style="display:inline-block; text-decoration:none; margin-top:0;">
+          Open Tour Guide Filter
+        </a>
+      </div>
+    </section>
+
+    <!-- Hotels -->
+    <section class="hotels" id="hotels">
+      <h2>Hotels</h2>
+      <div class="hotel-grid">
+        <div class="hotel-card">
+          <img src="Resources/hotels/ella/hide-ella-hotel-resort.png.jpg" alt="98 Acres Resort" />
+          <h3>Hide-Ella Hotel & Resort</h3>
+          <p>Ella</p>
+        </div>
+        <div class="hotel-card">
+          <img src="Resources/hotels/kandy/grand-serendib-hotel.png.jpg" alt="Theva Residency" />
+          <h3>Grand Serendib Hotel</h3>
+          <p>Kandy</p>
+        </div>
+        <div class="hotel-card">
+          <img src="Resources/hotels/galle/le-grand-galle.png" alt="Galle Fort Hotel" />
+          <h3>Le Grand Galle</h3>
+          <p>Galle</p>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a class="btn-outline" href="hotels.html">See all hotels</a>
+      </div>
+    </section>
+
+    <!-- Reviews with dummy testimonials -->
+    <section class="reviews" id="reviews">
+      <h2>Reviews</h2>
+      <p class="section-subtitle">
+        Hear from travelers who explored Sri Lanka with ExploreLanka guides, hotels and experiences.
+      </p>
+      <div class="review-grid">
+        <article class="review-card">
+          <p class="review-quote">
+            “Kasun knew every hidden viewpoint in Ella. Sunset at Nine Arch Bridge was unforgettable!”
+          </p>
+          <p class="review-author">— Sarah & Tom, UK</p>
+        </article>
+        <article class="review-card">
+          <p class="review-quote">
+            “Our Kandy guide Nimasha made the Temple of the Tooth come alive with stories and legends.”
+          </p>
+          <p class="review-author">— Priyanka, India</p>
+        </article>
+        <article class="review-card">
+          <p class="review-quote">
+            “Chaminda drove us safely from Galle to Sigiriya, stopping for surprise street-food tastings.”
+          </p>
+          <p class="review-author">— Luca & Emma, Italy</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ExploreLanka – Your Gateway to Sri Lanka 🇱🇰</p>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
